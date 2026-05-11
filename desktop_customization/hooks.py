@@ -26,7 +26,15 @@ app_license = "mit"
 
 # include js, css files in header of desk.html
 # app_include_css = "/assets/desktop_customization/css/desktop_customization.css"
-# app_include_js = "/assets/desktop_customization/js/desktop_customization.js"
+
+# NOTE: This app must be loaded AFTER frappe's desk.bundle.js.
+# Ensure desktop_customization is last in the Installed Applications
+# hooks resolution order.
+app_include_js = "/assets/desktop_customization/js/desktop_customization.js"
+
+# Boot Session
+# ------------------
+boot_session = "desktop_customization.api.apply_desktop_profile"
 
 # include js, css files in header of web template
 # web_include_css = "/assets/desktop_customization/css/desktop_customization.css"
@@ -255,4 +263,3 @@ app_license = "mit"
 # ------------
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
-

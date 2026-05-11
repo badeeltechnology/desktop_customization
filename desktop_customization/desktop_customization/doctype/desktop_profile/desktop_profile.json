@@ -1,0 +1,152 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:profile_name",
+ "creation": "2026-05-11 10:15:43.509531",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "profile_name",
+  "enabled",
+  "priority",
+  "sb_skip_desktop",
+  "skip_desktop",
+  "default_workspace",
+  "sb_assignment",
+  "roles",
+  "cb_assignment",
+  "users",
+  "sb_allowed_icons",
+  "desktop_icons",
+  "sb_allowed_workspaces",
+  "workspaces",
+  "cb_allowed_sidebars",
+  "sidebars"
+ ],
+ "fields": [
+  {
+   "fieldname": "profile_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Profile Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled"
+  },
+  {
+   "default": "0",
+   "description": "Higher priority profiles take precedence when a user has multiple role matches",
+   "fieldname": "priority",
+   "fieldtype": "Int",
+   "label": "Priority"
+  },
+  {
+   "fieldname": "sb_skip_desktop",
+   "fieldtype": "Section Break",
+   "label": "Skip Desktop"
+  },
+  {
+   "default": "0",
+   "description": "Bypass desktop and redirect user directly to the default workspace",
+   "fieldname": "skip_desktop",
+   "fieldtype": "Check",
+   "label": "Skip Desktop"
+  },
+  {
+   "depends_on": "eval:doc.skip_desktop",
+   "fieldname": "default_workspace",
+   "fieldtype": "Link",
+   "label": "Default Workspace",
+   "mandatory_depends_on": "eval:doc.skip_desktop",
+   "options": "Workspace"
+  },
+  {
+   "fieldname": "sb_assignment",
+   "fieldtype": "Section Break",
+   "label": "Assignment"
+  },
+  {
+   "fieldname": "roles",
+   "fieldtype": "Table",
+   "label": "Roles",
+   "options": "Has Role"
+  },
+  {
+   "fieldname": "cb_assignment",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "users",
+   "fieldtype": "Table",
+   "label": "Users",
+   "options": "Desktop Profile User"
+  },
+  {
+   "fieldname": "sb_allowed_icons",
+   "fieldtype": "Section Break",
+   "label": "Allowed Desktop Icons"
+  },
+  {
+   "fieldname": "desktop_icons",
+   "fieldtype": "Table",
+   "label": "Desktop Icons",
+   "options": "Desktop Profile Icon"
+  },
+  {
+   "fieldname": "sb_allowed_workspaces",
+   "fieldtype": "Section Break",
+   "label": "Allowed Workspaces"
+  },
+  {
+   "fieldname": "workspaces",
+   "fieldtype": "Table",
+   "label": "Workspaces",
+   "options": "Desktop Profile Workspace"
+  },
+  {
+   "fieldname": "cb_allowed_sidebars",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sidebars",
+   "fieldtype": "Table",
+   "label": "Sidebars",
+   "options": "Desktop Profile Sidebar"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-05-11 10:15:43.509531",
+ "modified_by": "Administrator",
+ "module": "Desktop Customization",
+ "name": "Desktop Profile",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

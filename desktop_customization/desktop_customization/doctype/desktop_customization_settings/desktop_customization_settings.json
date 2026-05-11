@@ -1,0 +1,55 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-05-11 10:15:53.452899",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "enabled",
+  "default_behavior"
+ ],
+ "fields": [
+  {
+   "default": "1",
+   "description": "Enable profile-based desktop and sidebar filtering",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enable Desktop Customization"
+  },
+  {
+   "default": "Show All",
+   "description": "What to show for users without a Desktop Profile",
+   "fieldname": "default_behavior",
+   "fieldtype": "Select",
+   "label": "Default Behavior",
+   "options": "Show All\nShow Nothing"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-05-11 10:15:53.452899",
+ "modified_by": "Administrator",
+ "module": "Desktop Customization",
+ "name": "Desktop Customization Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
